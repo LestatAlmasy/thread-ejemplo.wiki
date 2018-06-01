@@ -4,4 +4,4 @@ Java es un lenguaje de programación multihilo (Multithread) que significa que p
 **Ciclo de vida**
 Un hilo pasa por varias etapas en su ciclo de vida. Por ejemplo, un hilo nace, comienza, se ejecuta y luego muere. El siguiente diagrama muestra el ciclo de vida completo de un hilo.
 
-![Ciclo-de-vida](https://ibb.co/jvzsyJ)
+![CicloVida](https://ibb.co/jvzsyJ)
