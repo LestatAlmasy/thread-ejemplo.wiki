@@ -11,4 +11,5 @@ Los tipos de constructores soportados son:
 **Métodos**
 
 1. public void start(): Comienza la ejecución del subproceso. La Java Virtual Machine (JVM) llama al método run() sobre el subproceso.
-2. public void sleep(long miliseconds): Causa que el hilo que se está ejecutando se duerma (cese temporalmente la ejecución) durante el número especificado de milisegundos.
+2. public void join(): Espera hasta que el subproceso termine, por ejemplo, que un subproceso padre desee esperar hasta que un subproceso hijo termine su ejecución para proseguir.
+3. public void sleep(long miliseconds): Causa que el hilo que se está ejecutando se duerma (cese temporalmente la ejecución) durante el número especificado de milisegundos.
