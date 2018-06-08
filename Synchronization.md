@@ -1,13 +1,5 @@
+# Introducción
+
 Los hilos se comunican principalmente compartiendo el acceso a los objetos con los que interactúan. Esta forma de comunicación es extremadamente eficiente, pero hace posible dos tipos de errores: interferencia de hilo y errores de consistencia de memoria. La herramienta necesaria para evitar estos errores es la sincronización.
 
-
-However, synchronization can introduce thread contention, which occurs when two or more threads try to access the same resource simultaneously and cause the Java runtime to execute one or more threads more slowly, or even suspend their execution. Starvation and livelock are forms of thread contention. See the section Liveness for more information.
-
-This section covers the following topics:
-
-    Thread Interference describes how errors are introduced when multiple threads access shared data.
-    Memory Consistency Errors describes errors that result from inconsistent views of shared memory.
-    Synchronized Methods describes a simple idiom that can effectively prevent thread interference and memory consistency errors.
-    Implicit Locks and Synchronization describes a more general synchronization idiom, and describes how synchronization is based on implicit locks.
-    Atomic Access talks about the general idea of operations that can't be interfered with by other threads.
-
+Sin embargo, la sincronización puede introducir contención de subprocesos, que ocurre cuando dos o más subprocesos intentan acceder al mismo recurso simultáneamente y hacen que el tiempo de ejecución de Java ejecute uno o más subprocesos más lentamente, o incluso suspenda su ejecución. La inanición y el bloqueo en vivo son formas de contención de hilos. 
