@@ -9,20 +9,20 @@ Sin embargo, la sincronización puede introducir contención de subprocesos, que
 Describe un modismo simple que puede prevenir efectivamente la interferencia de hilos y los errores de consistencia de la memoria.
 Para sincronizar un método, simplemente agregue la palabra clave sincronizada a su declaración:
 
-`public class SynchronizedCounter {`
-    
-    `private int c = 0;`
+> public class SynchronizedCounter {
+>     
+>     private int c = 0;
 
-    `public synchronized void increment() {`
-        `c++;`
-    `}`
+>     public synchronized void increment() {
+>         c++;
+>     }
 
-    `public synchronized void decrement() {`
-        `c--;`
-    `}`
+>     public synchronized void decrement() {
+>         c--;
+>     }
 
-    `public synchronized int value() {`
-        `return c;`
-    `}`
+>     public synchronized int value() {
+>         return c;
+>     }
 
-`}`
+> }
