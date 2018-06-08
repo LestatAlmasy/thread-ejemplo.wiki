@@ -4,6 +4,8 @@ La clase Object es la raíz de la jerarquía de clases. Cada clase tiene Object 
 
 ## Métodos
 
+Para entender los siguientes métodos, es importante repasar que es un [monitor](https://github.com/LestatAlmasy/thread-ejemplo/wiki/Monitor) dentro de un objeto 
+
 **1. public final void notify():**
 
 Activa un único hilo que está esperando en el monitor de este objeto. Si hay muchos hilos esperando en este objeto, uno de ellos se elige para ser despertado. La elección es arbitraria y ocurre a discreción de la implementación. Un hilo espera en el monitor de un objeto llamando a uno de los métodos de espera.
