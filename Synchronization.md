@@ -10,7 +10,7 @@ Describe un modismo simple que puede prevenir efectivamente la interferencia de 
 Para sincronizar un método, simplemente agregue la palabra clave sincronizada a su declaración:
 
 public class SynchronizedCounter {
-    
+
     private int c = 0;
 
     public synchronized void increment() {
@@ -24,5 +24,9 @@ public class SynchronizedCounter {
     public synchronized int value() {
         return c;
     }
-
 }
+
+Si **count** es una instancia de **SynchronizedCounter**, sincronizar estos métodos tiene dos efectos:
+
+* En primer lugar, no es posible intercalar dos invocaciones de métodos sincronizados en el mismo objeto. Cuando un hilo está ejecutando un método sincronizado para un objeto, todos los otros hilos que invocan métodos sincronizados para el mismo bloque de objetos (suspenden la ejecución) hasta que el primer hilo termina con el objeto.
+* En segundo lugar, cuando sale un método sincronizado, establece automáticamente una relación de pasar antes con cualquier invocación posterior de un método sincronizado para el mismo objeto. Esto garantiza que los cambios en el estado del objeto sean visibles para todos los hilos.
